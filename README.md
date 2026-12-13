@@ -1,6 +1,6 @@
 # Adarsh Jha 3D Portfolio
 
-An interactive portfolio for Adarsh Jha, a Computer Science undergraduate interested in software engineering, cloud, data/AI and cybersecurity.
+An interactive portfolio for Adarsh Jha, a Computer Science undergraduate interested in software engineering, AI/ML, cloud computing and DevOps.
 
 The site preserves a React + Vite, Three.js, React Three Fiber, Drei, Spline, GSAP and Framer Motion experience with responsive navigation, 3D scenes, particles, an interactive skill keyboard and project exploration.
 

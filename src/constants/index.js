@@ -340,6 +340,7 @@ const projects = [
       "Autonomous multimodal agent platform handling PDFs, images, audio and text with RAG, planning, state-machine orchestration, tool execution and SSE streaming.",
     tags: ["Python", "FastAPI", "React/Vite", "RAG", "NumPy", "Docker", "AI/LLM"].map((name) => ({ name, color: "blue-text-gradient" })),
     source_code_link: "https://github.com/AdarshCodes1221/ParallelAI",
+    detail_page_link: "/projects/parallelai/",
   },
   {
     name: "GitHub Repo Inspector",
@@ -349,6 +350,7 @@ const projects = [
       "GitHub-integrated developer tool that analyzes repository health, documentation, licensing, activity and technology stacks.",
     tags: ["React/Vite", "Node.js", "Express.js", "GitHub REST API", "GitHub OAuth", "Recharts"].map((name) => ({ name, color: "green-text-gradient" })),
     source_code_link: "https://github.com/AdarshCodes1221/github-repo-inspector",
+    detail_page_link: "/projects/github-repo-inspector/",
   },
   {
     name: "Financial Fraud Detection",
@@ -358,6 +360,15 @@ const projects = [
       "Financial fraud detection and risk ranking combining AHP, TOPSIS and ELECTRE with AI/ML-based fraud prediction.",
     tags: ["Python", "NumPy", "Pandas", "Scikit-learn", "AI/ML", "AHP", "TOPSIS", "ELECTRE", "MCDM"].map((name) => ({ name, color: "pink-text-gradient" })),
     source_code_link: "https://github.com/AdarshCodes1221/-VALIDATING-AHP-TOPSIS-AND-ELECTRE-WITH-AI-FOR-REAL-TIME-FINANCIAL-FRAUD-DETECTION-",
+    detail_page_link: "/projects/financial-fraud-detection/",
+  },
+  {
+    name: "HostelOps",
+    description:
+      "Full-stack hostel management system for educational institutions and campus housing, with student onboarding, room allocation, grievance management, mess menus, campus bus routes and notifications.",
+    tags: ["React", "Vite", "TypeScript", "Node.js", "Express.js", "MongoDB Atlas"].map((name) => ({ name, color: "blue-text-gradient" })),
+    source_code_link: "https://github.com/AdarshCodes1221/HostelOps",
+    detail_page_link: "/projects/hostelops/",
   },
   {
     name: "Ghar-Apana-Sa",

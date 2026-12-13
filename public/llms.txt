@@ -1,25 +1,20 @@
 # Adarsh Jha
 
-> Computer Science undergraduate | Software Developer | AI, Cloud Computing and Cybersecurity enthusiast.
+> Computer Science undergraduate | Software Engineering, AI/ML, Cloud Computing and DevOps.
 
 ## Profile
 
 - Name: Adarsh Jha
-- Education: B.Tech in Computer Science and Engineering at Symbiosis Institute of Technology, Pune, India.
+- Education: B.Tech in Computer Science and Engineering at Symbiosis Institute of Technology, Pune.
 - Status: Undergraduate; expected graduation July 2027.
-- Geographic connection: Nepal and India; currently studying in Pune, India.
-- Interests: Software engineering, artificial intelligence, cloud computing, cybersecurity and DevOps.
-
-## Official links
-
-- Website: https://adarshjha.com.np/
+- Interests: Software Engineering, AI/ML, Cloud Computing and DevOps.
+- Official website: https://adarshjha.com.np/
 - GitHub: https://github.com/AdarshCodes1221
 - LinkedIn: https://www.linkedin.com/in/adarsh-jha-46a0041bb/
 
-## Selected portfolio projects
+## Portfolio projects
 
-- ParallelAI: Multimodal agent platform for PDFs, images, audio and text, with retrieval-augmented generation and tool execution. https://github.com/AdarshCodes1221/ParallelAI
-- GitHub Repo Inspector: Developer tool for analyzing repository health, documentation, licensing, activity and technology stacks. https://github.com/AdarshCodes1221/github-repo-inspector
-- Financial Fraud Detection: Project combining AHP, TOPSIS and ELECTRE with AI/ML-based fraud prediction. https://github.com/AdarshCodes1221/-VALIDATING-AHP-TOPSIS-AND-ELECTRE-WITH-AI-FOR-REAL-TIME-FINANCIAL-FRAUD-DETECTION-
-
-The portfolio homepage contains the current biography, projects and listed learning credentials.
+- ParallelAI: Multimodal agent platform handling PDFs, images, audio and text, with retrieval-augmented generation, planning, tool execution and SSE streaming. Project page: https://adarshjha.com.np/projects/parallelai/. Source: https://github.com/AdarshCodes1221/ParallelAI
+- GitHub Repo Inspector: Developer tool for analyzing repository health, documentation, licensing, activity and technology stacks. Project page: https://adarshjha.com.np/projects/github-repo-inspector/. Source: https://github.com/AdarshCodes1221/github-repo-inspector
+- Financial Fraud Detection: Project combining AHP, TOPSIS and ELECTRE with AI/ML-based fraud prediction. Project page: https://adarshjha.com.np/projects/financial-fraud-detection/. Source: https://github.com/AdarshCodes1221/-VALIDATING-AHP-TOPSIS-AND-ELECTRE-WITH-AI-FOR-REAL-TIME-FINANCIAL-FRAUD-DETECTION-
+- HostelOps: Full-stack hostel management system with student onboarding, room allocation, grievance management, mess menus, bus routes and notifications. Project page: https://adarshjha.com.np/projects/hostelops/. Source: https://github.com/AdarshCodes1221/HostelOps

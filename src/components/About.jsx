@@ -48,7 +48,7 @@ const About = () => {
         I'm Adarsh Jha, a Computer Science undergraduate at Symbiosis Institute
         of Technology, Pune, pursuing a B.Tech in Computer Science and
         Engineering (expected July 2027). I'm interested in software
-        engineering, AI/ML, and cloud technologies. My work includes{" "}
+        engineering, AI/ML, cloud computing and DevOps. My work includes{" "}
         <strong className="text-white">ParallelAI</strong>, a multimodal AI
         platform, <strong className="text-white">GitHub Repo Inspector</strong>
         , a developer tool for repository analysis, and an AI/ML-based financial

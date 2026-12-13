@@ -9,7 +9,7 @@ import { ComputersCanvas } from "./canvas";
 const Hero = () => {
   const cvPath = "/cv/Adarsh-Jha-CV.pdf";
   const [typedText, setTypedText] = useState("");
-  const typedItems = ["Software Engineering", "Cloud", "Data/AI", "Cybersecurity"];
+  const typedItems = ["Software Engineering", "AI/ML", "Cloud Computing", "DevOps"];
   const [itemIndex, setItemIndex] = useState(0);
   const [charIndex, setCharIndex] = useState(0);
   const [isTyping, setIsTyping] = useState(true);
@@ -102,7 +102,7 @@ const Hero = () => {
               |
             </span>
             <br />
-            <b>Building practical software across cloud, data and security.</b>
+            <b>Building practical software across AI/ML, cloud and DevOps.</b>
           </p>
         </div>
       </div>
