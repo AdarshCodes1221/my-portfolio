@@ -293,7 +293,7 @@ const ProjectModal = ({
                         >
                           <img
                             src={img}
-                            alt={`Thumbnail ${idx + 1}`}
+                            alt={`${project.name} preview ${idx + 1}`}
                             className="w-full h-full object-cover"
                           />
                         </button>

@@ -264,7 +264,7 @@ const Navbar = () => {
       <div className="pointer-events-none fixed bottom-5 left-6 z-40 hidden gap-4 text-xs uppercase tracking-[0.18em] text-white/45 md:flex">
         <a className="pointer-events-auto hover:text-white" href="https://github.com/AdarshCodes1221" target="_blank" rel="noopener noreferrer">GitHub</a>
         <a className="pointer-events-auto hover:text-white" href="https://www.linkedin.com/in/adarsh-jha-46a0041bb/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-        <a className="pointer-events-auto hover:text-white" href="http://adarshjha.com.np/" target="_blank" rel="noopener noreferrer">Portfolio</a>
+        <a className="pointer-events-auto hover:text-white" href="https://adarshjha.com.np/" target="_blank" rel="noopener noreferrer">Portfolio</a>
       </div>
     </motion.header>
   );

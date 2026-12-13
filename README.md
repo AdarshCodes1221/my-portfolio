@@ -32,7 +32,7 @@ This portfolio is based on a customized open-source MIT-licensed foundation. The
 
 ## Links
 
-- Portfolio: http://adarshjha.com.np/
+- Portfolio: https://adarshjha.com.np/
 - GitHub: https://github.com/AdarshCodes1221
 - LinkedIn: https://www.linkedin.com/in/adarsh-jha-46a0041bb/
 

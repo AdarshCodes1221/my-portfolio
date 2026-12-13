@@ -21,7 +21,7 @@ const ServiceCard = ({ index, title, icon }) => (
       >
         <img
           src={icon}
-          alt="web-development"
+          alt={title}
           className="w-16 h-16 object-contain"
         />
 
@@ -45,10 +45,15 @@ const About = () => {
         variants={fadeIn("", "", 0.1, 1)}
         className="mt-4 text-secondary text-[17px] max-w-3xl leading-[30px]"
       >
-        I'm Adarsh Jha, a Computer Science undergraduate interested in software
-        engineering, cloud and AWS, data/AI, and cybersecurity. I enjoy turning
-        ideas into practical projects across web, data and infrastructure while
-        continuing to deepen my technical foundations.
+        I'm Adarsh Jha, a Computer Science undergraduate at Symbiosis Institute
+        of Technology, Pune, pursuing a B.Tech in Computer Science and
+        Engineering (expected July 2027). I'm interested in software
+        engineering, AI/ML, and cloud technologies. My work includes{" "}
+        <strong className="text-white">ParallelAI</strong>, a multimodal AI
+        platform, <strong className="text-white">GitHub Repo Inspector</strong>
+        , a developer tool for repository analysis, and an AI/ML-based financial
+        fraud detection system. I enjoy building practical solutions and
+        exploring new technologies.
       </motion.p>
     </>
   );

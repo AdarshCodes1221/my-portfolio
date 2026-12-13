@@ -68,7 +68,7 @@ const ProjectCard = ({ index, name, image, source_code_link, onOpenModal }) => {
           >
             <img
               src={github}
-              alt="github"
+              alt=""
               className="w-5 h-5 opacity-75 group-hover:opacity-100 transition-opacity duration-300"
             />
           </motion.button>
@@ -199,7 +199,7 @@ const Works = () => {
                     >
                       <img
                         src={word.imgPath}
-                        alt="person"
+                        alt=""
                         className=" md:p-2 p-1 rounded-full bg-[#8ec5ff]"
                       />
                       <span

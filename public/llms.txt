@@ -1,0 +1,25 @@
+# Adarsh Jha
+
+> Computer Science undergraduate | Software Developer | AI, Cloud Computing and Cybersecurity enthusiast.
+
+## Profile
+
+- Name: Adarsh Jha
+- Education: B.Tech in Computer Science and Engineering at Symbiosis Institute of Technology, Pune, India.
+- Status: Undergraduate; expected graduation July 2027.
+- Geographic connection: Nepal and India; currently studying in Pune, India.
+- Interests: Software engineering, artificial intelligence, cloud computing, cybersecurity and DevOps.
+
+## Official links
+
+- Website: https://adarshjha.com.np/
+- GitHub: https://github.com/AdarshCodes1221
+- LinkedIn: https://www.linkedin.com/in/adarsh-jha-46a0041bb/
+
+## Selected portfolio projects
+
+- ParallelAI: Multimodal agent platform for PDFs, images, audio and text, with retrieval-augmented generation and tool execution. https://github.com/AdarshCodes1221/ParallelAI
+- GitHub Repo Inspector: Developer tool for analyzing repository health, documentation, licensing, activity and technology stacks. https://github.com/AdarshCodes1221/github-repo-inspector
+- Financial Fraud Detection: Project combining AHP, TOPSIS and ELECTRE with AI/ML-based fraud prediction. https://github.com/AdarshCodes1221/-VALIDATING-AHP-TOPSIS-AND-ELECTRE-WITH-AI-FOR-REAL-TIME-FINANCIAL-FRAUD-DETECTION-
+
+The portfolio homepage contains the current biography, projects and listed learning credentials.
